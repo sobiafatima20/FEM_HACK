@@ -1,0 +1,6 @@
+Test Case,Type,Input / Condition,Expected Result,Actual Result,Status
+TC-01,Normal,Date conversion,Date should be converted into datetime,datetime64[us],PASS
+TC-02,Invalid,Negative booking price,Negative price should be handled,0 negative prices remaining,PASS
+TC-03,Edge,Empty bookings dataset,Program should handle empty dataset,Empty dataset handled successfully,PASS
+TC-04,Data Validation,Inconsistent area names,"['Malir', 'Gulshan', 'North Karachi']","['Malir', 'Gulshan', 'North Karachi']",PASS
+TC-05,Duplicate Test,Duplicate booking ID,Duplicate booking should be removed,0 duplicate IDs remaining,PASS

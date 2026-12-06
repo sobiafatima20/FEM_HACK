@@ -1,0 +1,6 @@
+Test Case,Type,Input / Condition,Expected Result,Actual Result,Status
+TC-01,Normal,Date conversion,Date should be converted into datetime,datetime64[us],PASS
+TC-02,Invalid,Negative payment amount,Negative amount should be handled,0 negative amounts remaining,PASS
+TC-03,Edge,Empty payments dataset,Program should handle empty dataset,Empty dataset handled successfully,PASS
+TC-04,Data Validation,Inconsistent payment methods,"['JazzCash', 'JazzCash', 'Card']","['JazzCash', 'JazzCash', 'Card']",PASS
+TC-05,Duplicate Test,Duplicate payment ID,Duplicate payment should be removed,0 duplicate IDs remaining,PASS

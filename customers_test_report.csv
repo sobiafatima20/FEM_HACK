@@ -1,0 +1,6 @@
+Test Case,Type,Input / Condition,Expected Result,Actual Result,Status
+TC-01,Normal,Missing email value,Missing email replaced with Unknown,Unknown,PASS
+TC-02,Invalid,Duplicate Customer ID,Duplicate ID should be removed,0 duplicate IDs remaining,PASS
+TC-03,Edge,Empty Customers dataset,Program should handle empty dataset,Empty dataset handled successfully,PASS
+TC-04,Data Validation,Inconsistent area names,"['Malir', 'Gulshan', 'North Karachi']","['Malir', 'Gulshan', 'North Karachi']",PASS
+TC-05,Invalid Input,Accessing a missing column,KeyError should be handled without crashing,"Error handled successfully: ""Required column 'invalid_column' not found""",PASS
